@@ -1,0 +1,6 @@
+{
+  "name": "Windows Phone Desktop",
+  "description": "A sleek landscape Windows 11-style Android desktop launcher featuring multi-window multitasking, snap layouts, Start menu, Control Center, File Explorer, browser, themes, and real installed app launching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
